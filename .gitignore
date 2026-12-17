@@ -1,0 +1,40 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables and credentials
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local AI models
+models/
+*.gguf
+*.safetensors
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Testing cache
+.pytest_cache/
